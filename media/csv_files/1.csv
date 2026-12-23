@@ -1,0 +1,5 @@
+name,email,phone
+John,john@gmail.com,9876543210
+David,invalid-email,9876543211
+Priya,priya@gmail.com,123
+,missing@gmail.com,9876543213
