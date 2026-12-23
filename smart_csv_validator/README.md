@@ -20,7 +20,7 @@ Users can upload CSV files and view validation results through an interactive da
 - Valid and invalid record classification
 - Data quality score calculation
 - Interactive dashboard with charts
-- Search and filter uploaded files
+- Search and filter records
 - View detailed validation results
 - Download invalid records as CSV
 - Download complete validation reports
@@ -85,13 +85,13 @@ Smart CSV Data Quality Checker/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/kirangandham41/smart-csv-data-quality-checker.git
 ```
 
 ### 2. Open the project folder
 
 ```bash
-cd "Smart CSV Data Quality Checker"
+cd smart-csv-data-quality-checker
 ```
 
 ### 3. Create a virtual environment
@@ -141,6 +141,10 @@ Admin Panel:
 
 http://127.0.0.1:8000/admin/
 
+Admin Statistics Dashboard:
+
+http://127.0.0.1:8000/admin-dashboard/
+
 ## CSV File Format
 
 The application expects CSV files containing these columns:
@@ -173,7 +177,7 @@ The application calculates the data quality score using:
 Quality Score = (Valid Records / Total Records) * 100
 ```
 
-For example:
+Example:
 
 ```text
 Valid Records = 10
